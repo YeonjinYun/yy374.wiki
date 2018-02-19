@@ -1,0 +1,3 @@
+Welcome to the YeonjinYun wiki!
+This repository mainly would contain assignments related to the aguaclara project team, AguaClara is a multi-disciplinary program at Cornell University that designs sustainable sustainable, electricity-free water treatment systems committed to long-term environmental, social, and economic sustainability. Water treatment plants built using AguaClara technologies provide clean water to approximately 50,000 people. This technology is then implemented in Honduras and India in a partnership with Agua Para el Pueblo and AguaClara LLC. 
+I am currently a member of [(Contact Chamber Team)](https://github.com/AguaClara/contact_chamber) since Fall 2017. 
